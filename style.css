@@ -47,7 +47,7 @@ a{color:inherit}
 }
 .wordmark{font-family:Georgia,'Times New Roman',serif;font-weight:700;font-size:1.15rem;color:var(--ink);text-decoration:none;letter-spacing:.01em;white-space:nowrap}
 .wordmark .r{color:var(--pen)} .wordmark .g{color:var(--g)} .wordmark .b{color:var(--b)}
-.wordmark small{font-family:var(--sans);font-size:.72rem;font-weight:600;color:var(--navy);margin-left:.35rem;letter-spacing:.02em}
+.wordmark small{font-family:var(--sans);font-size:.85rem;font-weight:600;color:var(--navy);margin-left:.35rem;letter-spacing:.02em}
 
 .nav{display:flex;flex-wrap:wrap;align-items:baseline;gap:.35rem 1.25rem;font-size:.95rem;margin-left:auto}
 .nav a{color:var(--ink-2);text-decoration:none;white-space:nowrap;padding:.1rem 0 .35rem}
