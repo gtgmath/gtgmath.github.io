@@ -177,7 +177,9 @@ a{color:inherit}
   font-family:var(--serif);font-weight:700;color:var(--ink);
   font-size:clamp(1.2rem,4.3vw,1.42rem);line-height:1.65;letter-spacing:-.012em;
 }
-.article .pen-line .u{text-decoration:underline;text-decoration-color:var(--pen);text-decoration-thickness:2.5px;text-underline-offset:.28em;text-decoration-skip-ink:none}
+.article .u{text-decoration:underline;text-decoration-color:var(--pen);text-decoration-thickness:2.5px;text-underline-offset:.28em;text-decoration-skip-ink:none}
+/* 보통 문단 안에서 힘주는 말: 굵게 + 같은 빨간 펜 밑줄 */
+.article p:not(.pen-line) .u{font-weight:700;color:var(--ink);text-decoration-thickness:2px}
 
 /* 그래프 (모눈종이 위, 빨간 펜 선) */
 .graph{
